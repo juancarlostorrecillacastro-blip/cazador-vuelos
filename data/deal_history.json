@@ -1,5 +1,24 @@
 [
   {
+    "origin": "AGP",
+    "origin_name": "Málaga",
+    "destination": "MAN",
+    "destination_name": "Mánchester",
+    "price": 46,
+    "currency": "EUR",
+    "departure_at": "2027-02-01T22:30:00+01:00",
+    "return_at": "2027-02-06T20:30:00Z",
+    "airline": "U2",
+    "reason": "Precio sobresaliente para Reino Unido, muy por debajo de lo normal.",
+    "flight_link": "https://www.aviasales.com/search/AGP0102MAN06021",
+    "hotel_name": "Manchester Airport Stanley Hotel by Belvilla",
+    "hotel_price": 276.0,
+    "hotel_nights": 5,
+    "hotel_link": "https://www.hotels.com/ho210485/manchester-airport-stanley-hotel-bw-signature-collection-wilmslow-reino-unido/",
+    "total_price": 322.0,
+    "notified_at": "2026-11-28T19:14:46.008623+00:00"
+  },
+  {
     "origin": "SVQ",
     "origin_name": "Ciudad de Sevilla",
     "destination": "IBZ",
@@ -3724,24 +3743,5 @@
     "hotel_link": "https://www.hotels.com/ho274134/zenitude-hotel-residences-la-versoix-divonne-les-bains-francia/",
     "total_price": 117.0,
     "notified_at": "2026-09-20T05:14:13.172871+00:00"
-  },
-  {
-    "origin": "AGP",
-    "origin_name": "Málaga",
-    "destination": "LPA",
-    "destination_name": "Palmas de Gran Canaria",
-    "price": 51,
-    "currency": "EUR",
-    "departure_at": "2027-06-02T14:10:00+02:00",
-    "return_at": "2027-06-09T14:25:00+01:00",
-    "airline": "VY",
-    "reason": "Precio excepcional para Canarias con Vueling. Muy por debajo de lo habitual.",
-    "flight_link": "https://www.aviasales.com/search/AGP0206LPA09061",
-    "hotel_name": "Casa Ansite, at the Heart of Gran Canaria",
-    "hotel_price": 405.0,
-    "hotel_nights": 7,
-    "hotel_link": "https://www.hotels.com/ho4182838496/casa-ansite-at-the-heart-of-gran-canaria/",
-    "total_price": 456.0,
-    "notified_at": "2026-09-20T05:14:10.099101+00:00"
   }
 ]
