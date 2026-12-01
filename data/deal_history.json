@@ -1,5 +1,24 @@
 [
   {
+    "origin": "AGP",
+    "origin_name": "Málaga",
+    "destination": "LON",
+    "destination_name": "Londres",
+    "price": 28,
+    "currency": "EUR",
+    "departure_at": "2027-01-14T20:50:00+01:00",
+    "return_at": "2027-01-19T16:00:00Z",
+    "airline": "W9",
+    "reason": "Precio excepcional para ruta muy popular y concurrida, notablemente bajo.",
+    "flight_link": "https://www.aviasales.com/search/AGP1401LON19011",
+    "hotel_name": "Rockwell East",
+    "hotel_price": 625.0,
+    "hotel_nights": 5,
+    "hotel_link": "https://www.hotels.com/ho735759680/rockwell-east-londres-reino-unido/",
+    "total_price": 653.0,
+    "notified_at": "2026-12-01T07:24:19.623468+00:00"
+  },
+  {
     "origin": "SVQ",
     "origin_name": "Ciudad de Sevilla",
     "destination": "TRS",
@@ -3719,24 +3738,5 @@
     "hotel_link": "https://www.hotels.com/ho740955904/casa-rural-ubeda-pinoso-pinoso-espana/",
     "total_price": 434.0,
     "notified_at": "2026-09-20T05:14:55.869074+00:00"
-  },
-  {
-    "origin": "SVQ",
-    "origin_name": "Ciudad de Sevilla",
-    "destination": "PMI",
-    "destination_name": "Palma de Mallorca",
-    "price": 29,
-    "currency": "EUR",
-    "departure_at": "2026-11-10T13:15:00+01:00",
-    "return_at": "2026-11-14T17:50:00+01:00",
-    "airline": "FR",
-    "reason": "Precio excepcional para un vuelo directo nacional popular. Muy por debajo de lo habitual.",
-    "flight_link": "https://www.aviasales.com/search/SVQ1011PMI14111",
-    "hotel_name": "Las Palomas Apartments Econotels",
-    "hotel_price": 198.0,
-    "hotel_nights": 4,
-    "hotel_link": "https://www.hotels.com/ho238581/apartamentos-las-palomas-calvia-espana/",
-    "total_price": 227.0,
-    "notified_at": "2026-09-20T05:14:52.282306+00:00"
   }
 ]
