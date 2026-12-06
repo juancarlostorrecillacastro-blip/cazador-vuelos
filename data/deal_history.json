@@ -1,5 +1,24 @@
 [
   {
+    "origin": "SVQ",
+    "origin_name": "Ciudad de Sevilla",
+    "destination": "ROM",
+    "destination_name": "Roma",
+    "price": 32,
+    "currency": "EUR",
+    "departure_at": "2026-12-31T22:05:00+01:00",
+    "return_at": "2027-01-07T06:25:00+01:00",
+    "airline": "W4",
+    "reason": "Precio excepcional para Italia ida y vuelta.",
+    "flight_link": "https://www.aviasales.com/search/SVQ3112ROM07011",
+    "hotel_name": "Fabulous Village",
+    "hotel_price": 478.0,
+    "hotel_nights": 7,
+    "hotel_link": "https://www.hotels.com/ho369920/fabulous-village-roma-italia/",
+    "total_price": 510.0,
+    "notified_at": "2026-12-06T11:04:03.504156+00:00"
+  },
+  {
     "origin": "AGP",
     "origin_name": "Málaga",
     "destination": "LIS",
@@ -3714,24 +3733,5 @@
     "hotel_link": "https://www.hotels.com/ho4234471744/riad-villa-alain/",
     "total_price": 96.0,
     "notified_at": "2026-09-20T17:02:35.956767+00:00"
-  },
-  {
-    "origin": "AGP",
-    "origin_name": "Málaga",
-    "destination": "BRS",
-    "destination_name": "Bristol",
-    "price": 72,
-    "currency": "EUR",
-    "departure_at": "2026-10-09T10:30:00+02:00",
-    "return_at": "2026-10-13T20:10:00+01:00",
-    "airline": "U2",
-    "reason": "Buen precio para vuelo directo al Reino Unido con EasyJet.",
-    "flight_link": "https://www.aviasales.com/search/AGP0910BRS13101",
-    "hotel_name": "Flat 8",
-    "hotel_price": 290.0,
-    "hotel_nights": 4,
-    "hotel_link": "https://www.hotels.com/ho3867654784/",
-    "total_price": 362.0,
-    "notified_at": "2026-09-20T14:03:15.874768+00:00"
   }
 ]
