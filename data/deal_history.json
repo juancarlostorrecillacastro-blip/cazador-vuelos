@@ -2,6 +2,25 @@
   {
     "origin": "AGP",
     "origin_name": "Málaga",
+    "destination": "TIA",
+    "destination_name": "Tirana",
+    "price": 52,
+    "currency": "EUR",
+    "departure_at": "2026-12-17T22:15:00+01:00",
+    "return_at": "2026-12-24T17:55:00+01:00",
+    "airline": "W4",
+    "reason": "Muy barato para volar directo a los Balcanes.",
+    "flight_link": "https://www.aviasales.com/search/AGP1712TIA24121",
+    "hotel_name": "Belix Hotel Apartments Near the Beach",
+    "hotel_price": 123.0,
+    "hotel_nights": 7,
+    "hotel_link": "https://www.hotels.com/ho3643161024/belix-hotel-apartments-near-the-beach/",
+    "total_price": 175.0,
+    "notified_at": "2026-12-13T16:47:54.095851+00:00"
+  },
+  {
+    "origin": "AGP",
+    "origin_name": "Málaga",
     "destination": "WAW",
     "destination_name": "Varsovia",
     "price": 42,
@@ -3714,24 +3733,5 @@
     "hotel_link": "https://www.hotels.com/ho3466955424/shortstaypoland-kazimierza-wielkiego/",
     "total_price": 258.0,
     "notified_at": "2026-09-23T09:03:12.714490+00:00"
-  },
-  {
-    "origin": "AGP",
-    "origin_name": "Málaga",
-    "destination": "DUB",
-    "destination_name": "Dublín",
-    "price": 61,
-    "currency": "EUR",
-    "departure_at": "2026-11-18T06:35:00+01:00",
-    "return_at": "2026-11-23T19:20:00Z",
-    "airline": "FR",
-    "reason": "Muy buen precio para vuelo directo a Dublín, ruta de distancia media.",
-    "flight_link": "https://www.aviasales.com/search/AGP1811DUB23111",
-    "hotel_name": "To The Beach!",
-    "hotel_price": 521.0,
-    "hotel_nights": 5,
-    "hotel_link": "https://www.hotels.com/ho3691905152/",
-    "total_price": 582.0,
-    "notified_at": "2026-09-23T07:03:57.928970+00:00"
   }
 ]
