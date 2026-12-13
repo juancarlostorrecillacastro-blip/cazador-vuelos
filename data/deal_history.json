@@ -2,6 +2,25 @@
   {
     "origin": "AGP",
     "origin_name": "Málaga",
+    "destination": "WAW",
+    "destination_name": "Varsovia",
+    "price": 42,
+    "currency": "EUR",
+    "departure_at": "2027-01-22T06:45:00+01:00",
+    "return_at": "2027-01-26T20:50:00+01:00",
+    "airline": "FR",
+    "reason": "Ruta larga a Polonia por poco más de 40 euros.",
+    "flight_link": "https://www.aviasales.com/search/AGP2201WAW26011",
+    "hotel_name": "ShortStayPoland Kazimierza Wielkiego",
+    "hotel_price": 146.0,
+    "hotel_nights": 4,
+    "hotel_link": "https://www.hotels.com/ho3466955424/shortstaypoland-kazimierza-wielkiego/",
+    "total_price": 188.0,
+    "notified_at": "2026-12-13T02:27:55.607502+00:00"
+  },
+  {
+    "origin": "AGP",
+    "origin_name": "Málaga",
     "destination": "TIA",
     "destination_name": "Tirana",
     "price": 56,
@@ -3714,24 +3733,5 @@
     "hotel_link": "https://www.hotels.com/ho3691905152/",
     "total_price": 582.0,
     "notified_at": "2026-09-23T07:03:57.928970+00:00"
-  },
-  {
-    "origin": "AGP",
-    "origin_name": "Málaga",
-    "destination": "LON",
-    "destination_name": "Londres",
-    "price": 41,
-    "currency": "EUR",
-    "departure_at": "2026-10-22T20:30:00+02:00",
-    "return_at": "2026-10-27T16:00:00Z",
-    "airline": "W9",
-    "reason": "Precio increíblemente bajo para un vuelo directo a Londres. Muy raro de ver.",
-    "flight_link": "https://www.aviasales.com/search/AGP2210LON27101",
-    "hotel_name": "Warm Apartments in Queensway",
-    "hotel_price": 597.0,
-    "hotel_nights": 5,
-    "hotel_link": "https://www.hotels.com/ho3770105824/",
-    "total_price": 638.0,
-    "notified_at": "2026-09-22T14:03:05.798609+00:00"
   }
 ]
