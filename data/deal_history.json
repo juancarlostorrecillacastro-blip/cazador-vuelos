@@ -2,6 +2,25 @@
   {
     "origin": "AGP",
     "origin_name": "Málaga",
+    "destination": "GDN",
+    "destination_name": "Danzig",
+    "price": 43,
+    "currency": "EUR",
+    "departure_at": "2026-12-29T20:00:00+01:00",
+    "return_at": "2027-01-12T15:05:00+01:00",
+    "airline": "W6",
+    "reason": "Polonia por 43€ i/v directo en larga distancia es un chollazo.",
+    "flight_link": "https://www.aviasales.com/search/AGP2912GDN12011",
+    "hotel_name": "Lily Apart - Private rooms in the Old Town",
+    "hotel_price": 757.0,
+    "hotel_nights": 14,
+    "hotel_link": "https://www.hotels.com/ho3363635488/private-rooms-in-the-old-town-gdansk-polonia/",
+    "total_price": 800.0,
+    "notified_at": "2026-12-14T06:51:00.154724+00:00"
+  },
+  {
+    "origin": "AGP",
+    "origin_name": "Málaga",
     "destination": "TIA",
     "destination_name": "Tirana",
     "price": 52,
@@ -3714,24 +3733,5 @@
     "reason": "Precio increíble para destino de Europa del Este. Muy raro ver tan bajo.",
     "flight_link": "https://www.aviasales.com/search/AGP1511KSC19111",
     "notified_at": "2026-09-23T16:03:21.092623+00:00"
-  },
-  {
-    "origin": "SVQ",
-    "origin_name": "Ciudad de Sevilla",
-    "destination": "WAW",
-    "destination_name": "Varsovia",
-    "price": 108,
-    "currency": "EUR",
-    "departure_at": "2027-02-17T10:15:00+01:00",
-    "return_at": "2027-02-21T14:00:00+01:00",
-    "airline": "EC",
-    "reason": "Excelente precio para vuelo largo a Europa del Este, incluso con escala.",
-    "flight_link": "https://www.aviasales.com/search/SVQ1702WAW21021",
-    "hotel_name": "ShortStayPoland Kazimierza Wielkiego",
-    "hotel_price": 150.0,
-    "hotel_nights": 4,
-    "hotel_link": "https://www.hotels.com/ho3466955424/shortstaypoland-kazimierza-wielkiego/",
-    "total_price": 258.0,
-    "notified_at": "2026-09-23T09:03:12.714490+00:00"
   }
 ]
