@@ -2,6 +2,20 @@
   {
     "origin": "SVQ",
     "origin_name": "Ciudad de Sevilla",
+    "destination": "RAK",
+    "destination_name": "Marrakesh",
+    "price": 52,
+    "currency": "EUR",
+    "departure_at": "2027-01-07T17:00:00+01:00",
+    "return_at": "2027-02-07T05:45:00Z",
+    "airline": "FR",
+    "reason": "África por 52 euros i/v directo es un auténtico chollo.",
+    "flight_link": "https://www.aviasales.com/search/SVQ0701RAK07021",
+    "notified_at": "2026-12-20T21:59:44.552016+00:00"
+  },
+  {
+    "origin": "SVQ",
+    "origin_name": "Ciudad de Sevilla",
     "destination": "CTA",
     "destination_name": "Catania",
     "price": 34,
@@ -3724,24 +3738,5 @@
     "hotel_link": "https://www.hotels.com/ho391514/icke-apartments-berlin-alemania/",
     "total_price": 1087.0,
     "notified_at": "2026-09-24T21:52:55.684607+00:00"
-  },
-  {
-    "origin": "SVQ",
-    "origin_name": "Ciudad de Sevilla",
-    "destination": "KRK",
-    "destination_name": "Cracovia",
-    "price": 113,
-    "currency": "EUR",
-    "departure_at": "2026-10-23T07:20:00+02:00",
-    "return_at": "2026-10-27T10:15:00+01:00",
-    "airline": "FR",
-    "reason": "Excelente precio para Polonia con escala. Muy competitivo.",
-    "flight_link": "https://www.aviasales.com/search/SVQ2310KRK27101",
-    "hotel_name": "Apartamenty SaltApart 2",
-    "hotel_price": 180.0,
-    "hotel_nights": 4,
-    "hotel_link": "https://www.hotels.com/ho1026485184/apartamenty-saltapart-2-wieliczka-polonia/",
-    "total_price": 293.0,
-    "notified_at": "2026-09-24T12:04:21.619442+00:00"
   }
 ]
