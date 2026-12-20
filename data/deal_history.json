@@ -2,6 +2,25 @@
   {
     "origin": "SVQ",
     "origin_name": "Ciudad de Sevilla",
+    "destination": "CTA",
+    "destination_name": "Catania",
+    "price": 34,
+    "currency": "EUR",
+    "departure_at": "2027-02-08T20:50:00+01:00",
+    "return_at": "2027-02-14T21:30:00+01:00",
+    "airline": "FR",
+    "reason": "Precio insuperable para volar a Italia directo.",
+    "flight_link": "https://www.aviasales.com/search/SVQ0802CTA14021",
+    "hotel_name": "Casa Verdi",
+    "hotel_price": 176.0,
+    "hotel_nights": 6,
+    "hotel_link": "https://www.hotels.com/ho872502752/casa-verdi-catania-italia/",
+    "total_price": 210.0,
+    "notified_at": "2026-12-20T01:31:39.447897+00:00"
+  },
+  {
+    "origin": "SVQ",
+    "origin_name": "Ciudad de Sevilla",
     "destination": "EVN",
     "destination_name": "Ereván",
     "price": 130,
@@ -3724,24 +3743,5 @@
     "hotel_link": "https://www.hotels.com/ho1026485184/apartamenty-saltapart-2-wieliczka-polonia/",
     "total_price": 293.0,
     "notified_at": "2026-09-24T12:04:21.619442+00:00"
-  },
-  {
-    "origin": "SVQ",
-    "origin_name": "Ciudad de Sevilla",
-    "destination": "PMF",
-    "destination_name": "Parma",
-    "price": 63,
-    "currency": "EUR",
-    "departure_at": "2026-11-07T21:30:00+01:00",
-    "return_at": "2026-11-14T17:55:00+01:00",
-    "airline": "FR",
-    "reason": "Precio muy bajo para Italia, incluso con escala. Difícil encontrar más barato.",
-    "flight_link": "https://www.aviasales.com/search/SVQ0711PMF14111",
-    "hotel_name": "Villa Petra",
-    "hotel_price": 435.0,
-    "hotel_nights": 7,
-    "hotel_link": "https://www.hotels.com/ho1011000992/hotel-villa-petra-novellara-italia/",
-    "total_price": 498.0,
-    "notified_at": "2026-09-24T12:04:15.323022+00:00"
   }
 ]
