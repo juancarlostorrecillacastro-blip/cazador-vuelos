@@ -1,5 +1,24 @@
 [
   {
+    "origin": "AGP",
+    "origin_name": "Málaga",
+    "destination": "FRA",
+    "destination_name": "Francfort",
+    "price": 50,
+    "currency": "EUR",
+    "departure_at": "2026-12-26T06:20:00+01:00",
+    "return_at": "2027-01-01T06:25:00+01:00",
+    "airline": "FR",
+    "reason": "Fráncfort a 50 euros i/v directo es un precio muy competitivo.",
+    "flight_link": "https://www.aviasales.com/search/AGP2612FRA01011",
+    "hotel_name": "Hotel Restaurant Villa Romana",
+    "hotel_price": 283.0,
+    "hotel_nights": 6,
+    "hotel_link": "https://www.hotels.com/ho2666635040/hotel-restaurant-villa-romana-hainburg-alemania/",
+    "total_price": 333.0,
+    "notified_at": "2026-12-21T16:25:20.630706+00:00"
+  },
+  {
     "origin": "SVQ",
     "origin_name": "Ciudad de Sevilla",
     "destination": "RAK",
@@ -3719,24 +3738,5 @@
     "hotel_link": "https://www.hotels.com/ho3780845728/",
     "total_price": 363.0,
     "notified_at": "2026-09-24T21:53:18.639869+00:00"
-  },
-  {
-    "origin": "AGP",
-    "origin_name": "Málaga",
-    "destination": "BER",
-    "destination_name": "Berlín",
-    "price": 74,
-    "currency": "EUR",
-    "departure_at": "2026-12-17T06:30:00+01:00",
-    "return_at": "2027-01-02T06:20:00+01:00",
-    "airline": "FR",
-    "reason": "Muy buen precio para un vuelo directo a una capital europea de esta distancia.",
-    "flight_link": "https://www.aviasales.com/search/AGP1712BER02011",
-    "hotel_name": "Icke Apartments",
-    "hotel_price": 1013.0,
-    "hotel_nights": 16,
-    "hotel_link": "https://www.hotels.com/ho391514/icke-apartments-berlin-alemania/",
-    "total_price": 1087.0,
-    "notified_at": "2026-09-24T21:52:55.684607+00:00"
   }
 ]
