@@ -1,5 +1,24 @@
 [
   {
+    "origin": "SVQ",
+    "origin_name": "Ciudad de Sevilla",
+    "destination": "CTA",
+    "destination_name": "Catania",
+    "price": 30,
+    "currency": "EUR",
+    "departure_at": "2027-02-08T20:50:00+01:00",
+    "return_at": "2027-02-15T17:00:00+01:00",
+    "airline": "FR",
+    "reason": "Vuelo directo a Sicilia por 30 euros es un chollo histórico.",
+    "flight_link": "https://www.aviasales.com/search/SVQ0802CTA15021",
+    "hotel_name": "Casa Verdi",
+    "hotel_price": 188.0,
+    "hotel_nights": 7,
+    "hotel_link": "https://www.hotels.com/ho872502752/casa-verdi-catania-italia/",
+    "total_price": 218.0,
+    "notified_at": "2026-12-21T23:20:50.928745+00:00"
+  },
+  {
     "origin": "AGP",
     "origin_name": "Málaga",
     "destination": "FRA",
@@ -3719,24 +3738,5 @@
     "reason": "Excelente precio para vuelo directo al Reino Unido, muy competitivo.",
     "flight_link": "https://www.aviasales.com/search/SVQ1912BRS26121",
     "notified_at": "2026-09-25T10:44:54.349654+00:00"
-  },
-  {
-    "origin": "SVQ",
-    "origin_name": "Ciudad de Sevilla",
-    "destination": "VLC",
-    "destination_name": "Valencia",
-    "price": 38,
-    "currency": "EUR",
-    "departure_at": "2026-11-26T06:40:00+01:00",
-    "return_at": "2026-11-30T22:15:00+01:00",
-    "airline": "FR",
-    "reason": "Muy buen precio para un vuelo directo nacional ida/vuelta.",
-    "flight_link": "https://www.aviasales.com/search/SVQ2611VLC30111",
-    "hotel_name": "la terreta hotel casa rural",
-    "hotel_price": 325.0,
-    "hotel_nights": 4,
-    "hotel_link": "https://www.hotels.com/ho3780845728/",
-    "total_price": 363.0,
-    "notified_at": "2026-09-24T21:53:18.639869+00:00"
   }
 ]
