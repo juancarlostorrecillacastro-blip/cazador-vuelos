@@ -2,6 +2,25 @@
   {
     "origin": "AGP",
     "origin_name": "Málaga",
+    "destination": "GVA",
+    "destination_name": "Ginebra",
+    "price": 36,
+    "currency": "EUR",
+    "departure_at": "2027-03-13T10:05:00+01:00",
+    "return_at": "2027-03-18T06:30:00+01:00",
+    "airline": "U2",
+    "reason": "Suiza suele ser carísimo; 36 euros i/v es excepcional.",
+    "flight_link": "https://www.aviasales.com/search/AGP1303GVA18031",
+    "hotel_name": " Résidence Vacancéole Les Monts Jura  ",
+    "hotel_price": 222.0,
+    "hotel_nights": 5,
+    "hotel_link": "https://www.hotels.com/ho89471968/vvf-villages-les-monts-du-jura-lelex-lelex-francia/",
+    "total_price": 258.0,
+    "notified_at": "2026-12-24T20:55:44.072664+00:00"
+  },
+  {
+    "origin": "AGP",
+    "origin_name": "Málaga",
     "destination": "FEZ",
     "destination_name": "Fez",
     "price": 29,
@@ -3724,24 +3743,5 @@
     "hotel_link": "https://www.hotels.com/ho3557138752/",
     "total_price": 963.0,
     "notified_at": "2026-09-28T01:16:22.097465+00:00"
-  },
-  {
-    "origin": "AGP",
-    "origin_name": "Málaga",
-    "destination": "DUS",
-    "destination_name": "Düsseldorf",
-    "price": 68,
-    "currency": "EUR",
-    "departure_at": "2026-11-27T09:45:00+01:00",
-    "return_at": "2026-12-05T12:10:00+01:00",
-    "airline": "FR",
-    "reason": "Muy buen precio para un vuelo directo a Alemania, por debajo de lo habitual.",
-    "flight_link": "https://www.aviasales.com/search/AGP2711DUS05121",
-    "hotel_name": "JustStay Mülheim/Oberhausen Hotel & Apartments",
-    "hotel_price": 499.0,
-    "hotel_nights": 8,
-    "hotel_link": "https://www.hotels.com/ho2847133440/juststay-mulheim-mulheim-an-der-ruhr-alemania/",
-    "total_price": 567.0,
-    "notified_at": "2026-09-27T22:39:00.639301+00:00"
   }
 ]
